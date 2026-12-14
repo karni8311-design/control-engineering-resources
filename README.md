@@ -14,6 +14,14 @@ Every file below is a zip archive. Download it, extract the **whole** archive to
 | [Control_Engineering_Course.zip](Control_Engineering_Course.zip) | 11.8 MB | Control engineering laboratory course: teaching guides with MATLAB, LabVIEW, SOLIDWORKS Motion and multibody simulations, starting with a DC motor. | `START_HERE.html` |
 | [Holding_Steady_From_Robot_Arms_to_Microgrids.zip](Holding_Steady_From_Robot_Arms_to_Microgrids.zip) | 3.3 MB | Two 2026 research papers about microgrids (sensor faults in DC microgrids, and frequency regulation) with a spreadsheet of DOI references. | the two PDFs |
 
+## Book (PDF)
+
+| File | Size | What is inside |
+|---|---:|---|
+| [Control_Engineering_Theory_Design_and_Experiment.pdf](https://github.com/karni8311-design/control-engineering-resources/releases/download/control-engineering-pdf/Control_Engineering_Theory_Design_and_Experiment.pdf) | 126.1 MB | *Control Engineering — Theory, Design and Experiment*, the whole book as one PDF. |
+
+This PDF is larger than the 100 MB GitHub allows inside a repository, so it is attached to the release [Control Engineering — Theory, Design and Experiment (PDF)](https://github.com/karni8311-design/control-engineering-resources/releases/tag/control-engineering-pdf) instead. Click the file name above to download it directly; it is a normal PDF and needs no extracting.
+
 ## How to download
 
 1. Click a file name in the table above.
